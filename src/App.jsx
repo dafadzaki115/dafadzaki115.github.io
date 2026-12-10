@@ -156,7 +156,7 @@ function CurtainIntro({ onSkip }) {
         <p>WELCOME TO THE WORLD OF</p>
         <h2>DAFA<span>.</span></h2>
         <div className="curtain-center-rule"><i /></div>
-        <span>WEB DEVELOPMENT · CODE · AI · IoT</span>
+        <span>WEB DEVELOPMENT · AI · IoT</span>
       </div>
       <button className="curtain-skip" type="button" onClick={onSkip}>SKIP INTRO <b>↗</b></button>
       <div className="curtain-bottom-note" aria-hidden="true"><span>CREATIVE TECHNOLOGY</span><span>EST. 2026</span></div>
@@ -582,7 +582,7 @@ function App() {
               <span className="line"><span className="line-inner">Building Digital</span></span>
               <span className="line"><span className="line-inner">Solutions Through</span></span>
               <span className="line"><span className="line-inner"><em>Web Development,</em></span></span>
-              <span className="line"><span className="line-inner">Code, AI <i>&amp;</i> IoT<span className="hero-dot">.</span></span></span>
+              <span className="line"><span className="line-inner"> AI <i>&amp;</i> IoT<span className="hero-dot">.</span></span></span>
             </h1>
             <p className="hero-copy">I’m Dafa, an Internet Engineering student at Universitas Gadjah Mada. I develop for the web and work across AI and IoT to turn ideas into useful digital solutions.</p>
             <div className="hero-actions">
